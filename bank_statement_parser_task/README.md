@@ -20,6 +20,10 @@ python3 process_bank_statement.py <filename>
 Example:
 python3 process_bank_statement.py statement.pdf
 python3 process_bank_statement.py statement.png
+If the file is in a different location:
+python3 process_bank_statement.py /path/to/your/statement.pdf
+Or using relative path:
+python3 process_bank_statement.py ../documents/statement.pdf
 
 **Test Mode Usage**
 Add the `--test-mode` flag to use mock data. Test mode:
